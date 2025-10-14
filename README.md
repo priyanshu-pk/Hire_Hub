@@ -32,6 +32,6 @@ It includes authentication, role-based dashboards, and real-time job tracking wi
 **Authentication:** Firebase Auth  
 **Deployment:** Cloud-based (Frontend + Backend)  
 **API Design:** REST APIs for users, jobs, and applications  
-## 📁 Folder Structure
+
 
 Hir
